@@ -2,7 +2,7 @@
 
 Official implementation of the paper []()
 
-Our code is based on [pFedPG](https://github.com/MSungK/pFedPG)), the requirements should be installed correctly.
+Our code is based on [pFedPG](https://github.com/MSungK/pFedPG), the requirements should be installed correctly.
 
 If you find the code useful, please consider citing our paper using the following BibTeX entry.
 ```
