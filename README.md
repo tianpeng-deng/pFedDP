@@ -1,6 +1,6 @@
 # pFedDP
 
-Official implementation of the paper []()
+Official implementation of the paper [Personalized Federated Learning via Decoupled Visual Prompts and Adaptive Classifier Fusion](https://ieeexplore.ieee.org/abstract/document/11462842)
 
 Our code is based on [pFedPG](https://github.com/MSungK/pFedPG), the requirements should be installed correctly.
 
